@@ -105,4 +105,4 @@ where \(R_j^2\) comes from regressing \(x_j\) on the other predictors. A VIF abo
 
 Multiple regression separates the effects of several predictors by holding the others constant. Interpret each coefficient with that condition, encode categories with \(k - 1\) dummies, use interactions when effects depend on each other, check VIF for collinearity, and judge the model on data it has not seen.
 
-**Next:** Regression Diagnostics and Regularisation (Ridge and Lasso).
+**Next:** Regression Metrics.
